@@ -1,0 +1,47 @@
+# Helm
+*.tgz
+*.lock
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+*.bak
+*~
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+
+# Testing and CI
+.test/
+coverage/
+*.log
+
+# Build artifacts
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Chart dependencies
+charts/
+Chart.lock
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Rendered templates (for testing)
+rendered/
+
+
+# Added by Maturity Check
+.idea/
+.vscode/
+*.exe
+*.test
